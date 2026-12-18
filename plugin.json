@@ -1,0 +1,17 @@
+{
+  "name": "prj-offsite-quarterly-planning",
+  "displayName": "Designing Productive Team Offsites and Quarterly Planning Workshops (Thiết kế Team Offsite và Workshop lập kế hoạch quý hiệu quả cao)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/prj-offsite-quarterly-planning",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Designing Productive Team Offsites and Quarterly Planning Workshops | Thiết kế Team Offsite và Workshop lập kế hoạch quý hiệu quả cao - Tổ chức các buổi offsite và lập kế hoạch quý",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply prj-offsite-quarterly-planning (Thiết kế Team Offsite và Workshop lập kế hoạch quý hiệu quả cao) to my current task",
+    "Validate inputs and checklist for prj-offsite-quarterly-planning"
+  ]
+}
